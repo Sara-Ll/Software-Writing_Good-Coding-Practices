@@ -1,0 +1,11 @@
+name: test_env
+dependencies:
+  - python==3.12
+  - requests
+  - pandas
+  - pytz
+  - ipykernel
+  - scikit-learn
+  - networkx
+  - pytest
+  - pytest-cov
